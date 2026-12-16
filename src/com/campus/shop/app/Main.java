@@ -1,4 +1,11 @@
 // Lab 3 - Task 5: move this file to src/com/campus/shop/app/
+package com.campus.shop.app;
+
+import com.campus.shop.model.Date;
+import com.campus.shop.model.Product;
+import com.campus.shop.model.Shop;
+import com.campus.shop.util.PriceUtil;
+
 public class Main {
     public static void main(String[] args) {
         Product p1 = new Product("P001", "Notebook", 59.5, 20, "Stationery");

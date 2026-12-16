@@ -1,16 +1,18 @@
 // Lab 3 - Task 1: move this file to src/com/campus/shop/model/
+package com.campus.shop.model;
+
 public class Shop {
     String name;
     Product[] items;
     int count;
 
-    Shop(String name) {
+    public Shop(String name) {
         this.name = name;
         this.items = new Product[5];
         this.count = 0;
     }
 
-    boolean addProduct(Product p) {
+    public boolean addProduct(Product p) {
         if (count >= items.length) {
             return false;
         }
@@ -19,7 +21,7 @@ public class Shop {
         return true;
     }
 
-    double totalStockValue() {
+    public double totalStockValue() {
         double sum = 0;
         for (int i = 0; i < count; i++) {
             sum += items[i].totalValue();
@@ -27,7 +29,7 @@ public class Shop {
         return sum;
     }
 
-    Product findByCode(String code) {
+    public Product findByCode(String code) {
         for (int i = 0; i < count; i++) {
             if (items[i].code.equals(code)) {
                 return items[i];
@@ -36,13 +38,13 @@ public class Shop {
         return null;
     }
 
-    void printAll() {
+    public void printAll() {
         for (int i = 0; i < count; i++) {
             items[i].printInfo();
         }
     }
 
-    void printSummary() {
+    public void printSummary() {
         System.out.println("Shop: " + name + " (" + count + " products)");
         System.out.println("Total stock value: " + totalStockValue() + " THB");
     }
